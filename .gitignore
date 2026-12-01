@@ -1,0 +1,32 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*.json
+
+# Local browser evidence and configuration
+.playwright-mcp/
+.vscode/mcp.json
+
+# Root UI snapshots
+/basic-post-snapshot.yml
+/login-popup-snapshot.yml
+/qp-*.yml
+/quick-post-*.yml
+/rice-snapshot.yml
